@@ -1,0 +1,18 @@
+# Your own system prompt and the datasets filled with it
+system_prompt.txt
+**/data_filled/
+
+# Model weights and training artifacts live on Hugging Face, not here
+*.safetensors
+*.zip
+*.pt
+*.pth
+*.bin
+**/checkpoint-*/
+*-lora/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/

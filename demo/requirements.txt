@@ -1,0 +1,6 @@
+# torch is not listed: use the CUDA build already on the machine (Colab has one)
+transformers>=5.0
+peft>=0.20
+accelerate
+bitsandbytes
+gradio>=5.0
